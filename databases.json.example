@@ -1,0 +1,24 @@
+{
+  "default_database": "SJSINGLE",
+  "databases": [
+    {
+      "name": "SJSINGLE",
+      "description": "Primary diamond inventory / packet master",
+      "default": true,
+      "allow_write": false,
+      "tags": ["inventory", "production"]
+    },
+    {
+      "name": "SJWEB",
+      "description": "Web cart, e-bid, client activation",
+      "allow_write": false,
+      "tags": ["web"]
+    },
+    {
+      "name": "WEBCRM",
+      "description": "CRM, pricing, notifications",
+      "allow_write": false,
+      "tags": ["crm"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sqlserver-diamond-inventory": {
+      "command": "d:\\MCPSERVER\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "sqlserver_mcp"
+      ],
+      "cwd": "d:\\MCPSERVER",
+      "env": {
+        "SQLSERVER_MCP_ROOT": "d:\\MCPSERVER"
+      }
+    }
+  }
+}

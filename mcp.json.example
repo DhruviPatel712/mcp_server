@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "sqlserver-diamond-inventory": {
+      "command": "python",
+      "args": [
+        "-m",
+        "sqlserver_mcp"
+      ],
+      "cwd": "D:\\DEVOPS_PROJECTS\\MCPSERVER",
+      "env": {
+        "SQLSERVER_MCP_ROOT": "D:\\DEVOPS_PROJECTS\\MCPSERVER",
+        "MSSQL_DATABASES": "SJSINGLE,SJWEB,WEBCRM"
+      },
+      "env": {
+        "MSSQL_SERVER": "YOUR_UBUNTU_VM_IP",
+        "MSSQL_PORT": "1433",
+        "MSSQL_DATABASE": "DiamondInventory",
+        "MSSQL_USER": "sa",
+        "MSSQL_PASSWORD": "YOUR_PASSWORD",
+        "MSSQL_DRIVER": "ODBC Driver 18 for SQL Server",
+        "MSSQL_ENCRYPT": "true",
+        "MSSQL_TRUST_SERVER_CERTIFICATE": "true",
+        "MSSQL_ALLOW_WRITE": "false"
+      }
+    }
+  }
+}

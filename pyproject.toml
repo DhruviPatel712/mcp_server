@@ -1,0 +1,37 @@
+[project]
+name = "sqlserver-mcp"
+version = "1.0.0"
+description = "Production-grade MCP server for Microsoft SQL Server (Diamond Inventory)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "DevOps" }]
+dependencies = [
+    "mcp[cli]>=1.6.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "pyodbc>=5.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24"]
+
+[project.scripts]
+sqlserver-mcp = "sqlserver_mcp.server:main"
+sqlserver-mcp-api = "sqlserver_mcp.api:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sqlserver_mcp"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/sqlserver_mcp" = "sqlserver_mcp"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
